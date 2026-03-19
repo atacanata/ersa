@@ -1,0 +1,839 @@
+name,theme,keep_reason,reject_risk,pronunciation_score,clarity_score,brandability_score
+hizgo,hiz,hiz temasında brandable hız,düşük risk,8,6,9
+hizra,hiz,hiz temasında brandable hız,düşük risk,8,6,9
+hizvo,hiz,hiz temasında brandable hız,düşük risk,8,6,9
+hizlo,hiz,hiz temasında brandable hız,düşük risk,8,6,9
+tamgo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,9
+netgo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,9
+bulo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+secgo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+bulgo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+secra,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+bulra,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+netra,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+tamra,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+netvo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+tamvo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+seclo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+bullo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+netlo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+tamlo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,9
+jetgo,hiz,hiz temasında jet+go,düşük risk,8,5,9
+okgo,hiz,hiz temasında ok+go,düşük risk,8,5,9
+okify,hiz,hiz temasında ok+ify,düşük risk,8,5,9
+sipgo,hiz,hiz temasında sip+go,düşük risk,8,5,9
+tikgo,hiz,hiz temasında tik+go,düşük risk,8,5,9
+patgo,hiz,hiz temasında pat+go,düşük risk,8,5,9
+ango,hiz,hiz temasında an+go,düşük risk,8,5,9
+anify,hiz,hiz temasında an+ify,düşük risk,8,5,9
+zipgo,hiz,hiz temasında zip+go,düşük risk,8,5,9
+zipio,hiz,hiz temasında zip+io,düşük risk,8,5,9
+anigo,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+anira,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+zipra,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+anivo,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+jetvo,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+anilo,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+jetlo,hiz,hiz temasında brandable hız,düşük risk,8,5,9
+hizza,hiz,hiz temasında brandable hız,düşük risk,8,6,8
+tamal,dogru_secim,dogru_secim temasında tam+al,düşük risk,8,7,7
+netal,dogru_secim,dogru_secim temasında net+al,düşük risk,8,7,7
+fitgo,dogru_secim,dogru_secim temasında fit+go,düşük risk,8,5,9
+fitra,dogru_secim,dogru_secim temasında fit+ra,düşük risk,8,5,9
+secivo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,8
+secora,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,8
+secura,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,8
+seculo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,8
+secira,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,8
+algogo,akilli_karar,akilli_karar temasında algo+go,düşük risk,8,6,8
+algoify,akilli_karar,akilli_karar temasında algo+ify,düşük risk,8,6,8
+algora,akilli_karar,akilli_karar temasında algo+ra,düşük risk,8,6,8
+algoio,akilli_karar,akilli_karar temasında algo+io,düşük risk,8,6,8
+neogo,akilli_karar,akilli_karar temasında neo+go,düşük risk,8,5,9
+neoly,akilli_karar,akilli_karar temasında neo+ly,düşük risk,8,5,9
+neora,akilli_karar,akilli_karar temasında neo+ra,düşük risk,8,5,9
+neoio,akilli_karar,akilli_karar temasında neo+io,düşük risk,8,5,9
+akira,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,9
+akilgo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,6,8
+secvo,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,9
+bulvo,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,9
+alvo,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,9
+alura,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,9
+tekvo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+datvo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+corvo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+hubvo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+tekra,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+datra,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+corra,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+hubra,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+tekgo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+datgo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+corgo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+hubgo,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,9
+pilo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+filo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+milo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+sevo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+pivo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+fivo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+mivo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+hiza,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+hizo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+hize,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+hizu,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+seci,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+seco,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+secu,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+sece,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+buli,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+bulu,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+bule,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+tami,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+tamo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+tamu,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+tame,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+neti,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+neto,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+netu,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+nete,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+secko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+bulko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+hizko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+netko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+tamko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,8
+rigo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+zigo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+rira,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+zira,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,9
+netlego,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,8
+guvengo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,8
+guvenra,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,8
+dogrugo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,8
+secara,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,8
+bulara,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,8
+hizara,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,8
+yongo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,9
+netcera,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,8
+netcego,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,8
+hemenal,hiz,hiz temasında hemen+al,düşük risk,8,7,6
+hizlial,hiz,hiz temasında hizli+al,düşük risk,8,7,6
+jetal,hiz,hiz temasında jet+al,düşük risk,8,6,7
+jetla,hiz,hiz temasında jet+la,düşük risk,8,5,8
+oksec,hiz,hiz temasında ok+sec,düşük risk,8,6,7
+okbul,hiz,hiz temasında ok+bul,düşük risk,8,6,7
+okal,hiz,hiz temasında ok+al,düşük risk,8,6,7
+okla,hiz,hiz temasında ok+la,düşük risk,8,5,8
+sipal,hiz,hiz temasında sip+al,düşük risk,8,6,7
+sipla,hiz,hiz temasında sip+la,düşük risk,8,5,8
+tikal,hiz,hiz temasında tik+al,düşük risk,8,6,7
+tikla,hiz,hiz temasında tik+la,düşük risk,8,5,8
+patal,hiz,hiz temasında pat+al,düşük risk,8,6,7
+patla,hiz,hiz temasında pat+la,düşük risk,8,5,8
+ansec,hiz,hiz temasında an+sec,düşük risk,8,6,7
+anbul,hiz,hiz temasında an+bul,düşük risk,8,6,7
+anal,hiz,hiz temasında an+al,düşük risk,8,6,7
+anla,hiz,hiz temasında an+la,düşük risk,8,5,8
+swiftio,hiz,hiz temasında swift+io,düşük risk,8,5,8
+snapio,hiz,hiz temasında snap+io,düşük risk,8,5,8
+flashio,hiz,hiz temasında flash+io,düşük risk,8,5,8
+quickio,hiz,hiz temasında quick+io,düşük risk,8,5,8
+boltio,hiz,hiz temasında bolt+io,düşük risk,8,5,8
+zipal,hiz,hiz temasında zip+al,düşük risk,8,6,7
+dashio,hiz,hiz temasında dash+io,düşük risk,8,5,8
+blitzio,hiz,hiz temasında blitz+io,düşük risk,8,5,8
+sanigo,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+sanira,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+jetix,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+sanivo,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+sanilo,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+aniza,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+jetta,hiz,hiz temasında brandable hız,düşük risk,8,5,8
+antal,hiz,hiz temasında brandable hız,düşük risk,8,6,7
+fitix,dogru_secim,dogru_secim temasında fit+ix,düşük risk,8,5,8
+optal,dogru_secim,dogru_secim temasında opt+al,düşük risk,8,6,7
+optix,dogru_secim,dogru_secim temasında opt+ix,düşük risk,8,5,8
+secana,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,7
+secimo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,7
+secuno,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,7
+secify,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,7,6,8
+fitora,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,5,8
+optora,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,5,8
+fitivo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,5,8
+optivo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,5,8
+secanto,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,7
+sortivo,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,5,8
+akilligo,akilli_karar,akilli_karar temasında akilli+go,düşük risk,8,6,7
+zekigo,akilli_karar,akilli_karar temasında zeki+go,düşük risk,8,5,8
+bilgego,akilli_karar,akilli_karar temasında bilge+go,düşük risk,8,5,8
+smartio,akilli_karar,akilli_karar temasında smart+io,düşük risk,8,5,8
+wisego,akilli_karar,akilli_karar temasında wise+go,düşük risk,8,5,8
+wiseify,akilli_karar,akilli_karar temasında wise+ify,düşük risk,8,5,8
+wisera,akilli_karar,akilli_karar temasında wise+ra,düşük risk,8,5,8
+wiseio,akilli_karar,akilli_karar temasında wise+io,düşük risk,8,5,8
+logicgo,akilli_karar,akilli_karar temasında logic+go,düşük risk,8,5,8
+logicra,akilli_karar,akilli_karar temasında logic+ra,düşük risk,8,5,8
+logicio,akilli_karar,akilli_karar temasında logic+io,düşük risk,8,5,8
+mindio,akilli_karar,akilli_karar temasında mind+io,düşük risk,8,5,8
+braingo,akilli_karar,akilli_karar temasında brain+go,düşük risk,8,5,8
+brainra,akilli_karar,akilli_karar temasında brain+ra,düşük risk,8,5,8
+brainio,akilli_karar,akilli_karar temasında brain+io,düşük risk,8,5,8
+algoly,akilli_karar,akilli_karar temasında algo+ly,düşük risk,7,6,8
+algoix,akilli_karar,akilli_karar temasında algo+ix,düşük risk,8,6,7
+sensego,akilli_karar,akilli_karar temasında sense+go,düşük risk,8,5,8
+sensera,akilli_karar,akilli_karar temasında sense+ra,düşük risk,8,5,8
+senseio,akilli_karar,akilli_karar temasında sense+io,düşük risk,8,5,8
+neoal,akilli_karar,akilli_karar temasında neo+al,düşük risk,8,6,7
+neoify,akilli_karar,akilli_karar temasında neo+ify,düşük risk,8,5,8
+neoix,akilli_karar,akilli_karar temasında neo+ix,düşük risk,8,5,8
+zekivo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+zekora,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+bilgora,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+mantigo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+neofy,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+sensora,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+aklogo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+aklivo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,8
+karvo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+tarvo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+secta,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+bulta,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+alta,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+secna,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+bulna,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+alna,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+secya,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+bulya,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+alya,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+arivo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+erivo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+orivo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+urivo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+axigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+exigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+oxigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+akura,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+ekura,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+okura,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+amira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+emira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+omira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+vora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+nora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+tora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+kora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+sora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+dora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+vigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+nigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+tigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+kigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+sigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+digo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+vira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+nira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+tira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+kira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+sira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+dira,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+velo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+nelo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+telo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+kelo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+selo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,9
+secelo,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+bulura,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,8
+seccore,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+bulcore,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+alcore,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+alhub,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+allab,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+secnode,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+bulnode,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+alnode,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+secdata,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+buldata,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+aldata,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+alpulse,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+hubal,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+labal,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,7
+pixa,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+fixa,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+mixa,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+piko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+fiko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+miko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+seka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+pika,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+fika,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+mika,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+sero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+piro,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+firo,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+miro,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+sela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+pila,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+fila,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+mila,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+seta,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+pita,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+fita,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+mita,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+tamily,kisa_net,kisa_net temasında kısa ve net,düşük risk,7,6,8
+bulut,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,7
+secat,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,7
+hizat,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,6,7
+reko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+zeko,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+veka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+neka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+teka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+reka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+zeka,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+vela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+nela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+tela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+rela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+zela,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+vero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+nero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+tero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+rero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+zero,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+viso,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+niso,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+tiso,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+riso,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+ziso,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+vito,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+nito,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+tito,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+rito,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+zito,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,8
+netleal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,7,6
+secici,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,7
+bulucu,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,7
+eslego,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+gorusgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+karargo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+acikgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+rahatgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+sadego,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+hafifgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,8
+decisio,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+bulava,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizava,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+secova,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+bulova,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizova,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+secuva,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+buluva,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizuva,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+secere,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+bulere,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizere,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+seciri,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+buliri,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hiziri,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+secoro,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+buloro,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizoro,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+securu,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+buluru,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+hizuru,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+rotago,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+hedefgo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+hedefra,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+nexo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+vexo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+pixo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+fixo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+mixo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+secimci,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+eslesgo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,8
+dogrucu,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,7
+cabukal,hiz,hiz temasında cabuk+al,düşük risk,8,6,6
+simdial,hiz,hiz temasında simdi+al,düşük risk,8,6,6
+jetify,hiz,hiz temasında jet+ify,düşük risk,7,5,8
+sipify,hiz,hiz temasında sip+ify,düşük risk,7,5,8
+tikify,hiz,hiz temasında tik+ify,düşük risk,7,5,8
+patify,hiz,hiz temasında pat+ify,düşük risk,7,5,8
+snapgo,hiz,hiz temasında snap+go,düşük risk,7,5,8
+quickal,hiz,hiz temasında quick+al,düşük risk,8,6,6
+zipify,hiz,hiz temasında zip+ify,düşük risk,7,5,8
+snapvo,hiz,hiz temasında brandable hız,düşük risk,7,5,8
+snaplo,hiz,hiz temasında brandable hız,düşük risk,7,5,8
+saniza,hiz,hiz temasında brandable hız,düşük risk,8,5,7
+anvur,hiz,hiz temasında brandable hız,düşük risk,8,5,7
+anlik,hiz,hiz temasında brandable hız,düşük risk,8,5,7
+anlasec,hiz,hiz temasında brandable hız,düşük risk,8,6,6
+kesinal,dogru_secim,dogru_secim temasında kesin+al,düşük risk,8,6,6
+tamsec,dogru_secim,dogru_secim temasında tam+sec,düşük risk,7,7,6
+tambul,dogru_secim,dogru_secim temasında tam+bul,düşük risk,7,7,6
+netsec,dogru_secim,dogru_secim temasında net+sec,düşük risk,7,7,6
+netbul,dogru_secim,dogru_secim temasında net+bul,düşük risk,7,7,6
+fital,dogru_secim,dogru_secim temasında fit+al,düşük risk,8,6,6
+fitify,dogru_secim,dogru_secim temasında fit+ify,düşük risk,7,5,8
+optify,dogru_secim,dogru_secim temasında opt+ify,düşük risk,7,5,8
+secimax,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,6
+secogen,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,8,6,6
+seclix,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,7,6,7
+akillial,akilli_karar,akilli_karar temasında akilli+al,düşük risk,8,7,5
+zekisec,akilli_karar,akilli_karar temasında zeki+sec,düşük risk,8,6,6
+zekibul,akilli_karar,akilli_karar temasında zeki+bul,düşük risk,8,6,6
+zekial,akilli_karar,akilli_karar temasında zeki+al,düşük risk,8,6,6
+bilgeal,akilli_karar,akilli_karar temasında bilge+al,düşük risk,8,6,6
+keskingo,akilli_karar,akilli_karar temasında keskin+go,düşük risk,7,6,7
+wisesec,akilli_karar,akilli_karar temasında wise+sec,düşük risk,8,6,6
+wisebul,akilli_karar,akilli_karar temasında wise+bul,düşük risk,8,6,6
+wiseal,akilli_karar,akilli_karar temasında wise+al,düşük risk,8,6,6
+wisely,akilli_karar,akilli_karar temasında wise+ly,düşük risk,7,5,8
+wiseix,akilli_karar,akilli_karar temasında wise+ix,düşük risk,8,5,7
+logical,akilli_karar,akilli_karar temasında logic+al,düşük risk,8,6,6
+logicix,akilli_karar,akilli_karar temasında logic+ix,düşük risk,8,5,7
+brainal,akilli_karar,akilli_karar temasında brain+al,düşük risk,8,6,6
+brainix,akilli_karar,akilli_karar temasında brain+ix,düşük risk,8,5,7
+algosec,akilli_karar,akilli_karar temasında algo+sec,düşük risk,8,7,5
+algobul,akilli_karar,akilli_karar temasında algo+bul,düşük risk,8,7,5
+algoal,akilli_karar,akilli_karar temasında algo+al,düşük risk,8,6,6
+senseal,akilli_karar,akilli_karar temasında sense+al,düşük risk,8,6,6
+senseix,akilli_karar,akilli_karar temasında sense+ix,düşük risk,8,5,7
+neosec,akilli_karar,akilli_karar temasında neo+sec,düşük risk,8,6,6
+neobul,akilli_karar,akilli_karar temasında neo+bul,düşük risk,8,6,6
+zekify,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,8
+neorix,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,7
+karta,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+tarta,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+karna,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+tarna,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+karya,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+tarya,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+pivora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+sivora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+navora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+kavora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+sinara,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+kanara,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+venora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+areza,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+ereza,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+oreza,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+ureza,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+avero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+evero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+overo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+uvero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+aviso,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+eviso,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+oviso,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+adero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+edero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+odero,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+afiro,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+efiro,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+ofiro,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+vexa,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+nexa,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+texa,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+kexa,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+veko,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+neko,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+teko,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+keko,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+seko,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+veno,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+neno,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+teno,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+keno,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+seno,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+bularo,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,7
+alanto,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,7
+karelo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+tarura,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+navigo,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+eskora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+radora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+kaptura,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+findera,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+seekora,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+scoutra,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,8
+datasec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+databul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+coresec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+corebul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+nodesec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+nodebul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+nodeal,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,6,6
+secly,kisa_net,kisa_net temasında kısa ve net,telaffuz orta-zor,5,6,9
+bully,kisa_net,kisa_net temasında kısa ve net,telaffuz orta-zor,5,6,9
+hizly,kisa_net,kisa_net temasında kısa ve net,telaffuz orta-zor,5,6,9
+netly,kisa_net,kisa_net temasında kısa ve net,telaffuz orta-zor,5,6,9
+tarat,kisa_net,kisa_net temasında kısa ve net,düşük risk,8,5,7
+suresec,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+truesec,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+truebul,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+surebul,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+puresec,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+purebul,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,6,6
+isabetgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,7
+kararal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+cozumal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+uygunal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+anlamal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+tiklaal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+anindago,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,7
+anindaly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,7,6,7
+hizlily,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,6,6,8
+aciksec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+acikbul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+rahatal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+sadeal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+sadely,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,7,5,8
+hafifal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,6,6
+snapora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+boltora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+zipora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+dashora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+wiseora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+mindora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+findora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+spotora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+pureora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+leanora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+snapivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+boltivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+zipivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+dashivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+wiseivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+seekra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+zipix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,8
+fitmero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+optero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+findero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+seekero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+spotero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+wisero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+purero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+serava,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+isaretgo,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+rotasec,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,6
+rotabul,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,6
+kararci,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+bulucum,yaratici,yaratici temasında yaratıcı,düşük risk,8,6,6
+uyguncu,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,7
+anindaal,hiz,hiz temasında aninda+al,düşük risk,8,6,5
+hizlisec,hiz,hiz temasında hizli+sec,düşük risk,7,7,5
+hizlibul,hiz,hiz temasında hizli+bul,düşük risk,7,7,5
+jetsec,hiz,hiz temasında jet+sec,düşük risk,7,6,6
+jetbul,hiz,hiz temasında jet+bul,düşük risk,7,6,6
+jetly,hiz,hiz temasında jet+ly,telaffuz orta-zor,5,5,9
+okly,hiz,hiz temasında ok+ly,telaffuz orta-zor,5,5,9
+sipsec,hiz,hiz temasında sip+sec,düşük risk,7,6,6
+sipbul,hiz,hiz temasında sip+bul,düşük risk,7,6,6
+siply,hiz,hiz temasında sip+ly,telaffuz orta-zor,5,5,9
+tiksec,hiz,hiz temasında tik+sec,düşük risk,7,6,6
+tikbul,hiz,hiz temasında tik+bul,düşük risk,7,6,6
+tikly,hiz,hiz temasında tik+ly,telaffuz orta-zor,5,5,9
+patsec,hiz,hiz temasında pat+sec,düşük risk,7,6,6
+patbul,hiz,hiz temasında pat+bul,düşük risk,7,6,6
+patly,hiz,hiz temasında pat+ly,telaffuz orta-zor,5,5,9
+anly,hiz,hiz temasında an+ly,telaffuz orta-zor,5,5,9
+snapal,hiz,hiz temasında snap+al,düşük risk,7,6,6
+snapify,hiz,hiz temasında snap+ify,düşük risk,6,5,8
+quickify,hiz,hiz temasında quick+ify,düşük risk,7,5,7
+boltal,hiz,hiz temasında bolt+al,düşük risk,7,6,6
+boltify,hiz,hiz temasında bolt+ify,düşük risk,6,5,8
+zipsec,hiz,hiz temasında zip+sec,düşük risk,7,6,6
+zipbul,hiz,hiz temasında zip+bul,düşük risk,7,6,6
+ziply,hiz,hiz temasında zip+ly,telaffuz orta-zor,5,5,9
+dashal,hiz,hiz temasında dash+al,düşük risk,7,6,6
+dashify,hiz,hiz temasında dash+ify,düşük risk,6,5,8
+boltix,hiz,hiz temasında brandable hız,düşük risk,7,5,7
+snappa,hiz,hiz temasında brandable hız,düşük risk,7,5,7
+turbal,hiz,hiz temasında brandable hız,düşük risk,7,6,6
+turbul,hiz,hiz temasında brandable hız,düşük risk,7,6,6
+fitly,dogru_secim,dogru_secim temasında fit+ly,telaffuz orta-zor,5,5,9
+optgo,dogru_secim,dogru_secim temasında opt+go,telaffuz orta-zor,5,5,9
+optra,dogru_secim,dogru_secim temasında opt+ra,telaffuz orta-zor,5,5,9
+sortal,dogru_secim,dogru_secim temasında sort+al,düşük risk,7,6,6
+sortify,dogru_secim,dogru_secim temasında sort+ify,düşük risk,6,5,8
+sortix,dogru_secim,dogru_secim temasında sort+ix,düşük risk,7,5,7
+fitlix,dogru_secim,dogru_secim temasında brandable seçim,düşük risk,7,5,7
+akillisec,akilli_karar,akilli_karar temasında akilli+sec,marka hissi zayıf,8,7,4
+akillibul,akilli_karar,akilli_karar temasında akilli+bul,marka hissi zayıf,8,7,4
+mantikgo,akilli_karar,akilli_karar temasında mantik+go,düşük risk,7,5,7
+keskinal,akilli_karar,akilli_karar temasında keskin+al,düşük risk,7,7,5
+logicify,akilli_karar,akilli_karar temasında logic+ify,düşük risk,7,5,7
+mindal,akilli_karar,akilli_karar temasında mind+al,düşük risk,7,6,6
+mindify,akilli_karar,akilli_karar temasında mind+ify,düşük risk,6,5,8
+mindix,akilli_karar,akilli_karar temasında mind+ix,düşük risk,7,5,7
+brainify,akilli_karar,akilli_karar temasında brain+ify,düşük risk,7,5,7
+sensely,akilli_karar,akilli_karar temasında sense+ly,düşük risk,6,5,8
+senseify,akilli_karar,akilli_karar temasında sense+ify,düşük risk,7,5,7
+kesmix,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,7
+smartivo,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,7
+algofit,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,6,5
+wisefy,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,7
+mantikra,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,7
+bilgely,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,6,5,8
+neovis,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,6
+neotik,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,8,5,6
+alvion,soyut_marka,soyut_marka temasında soyut brandable,düşük risk,8,5,6
+pivota,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,7
+sensiva,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,7
+motiva,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,7
+optiva,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,7
+selekta,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,7
+sechub,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+bulhub,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+seclab,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+bullab,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+secpulse,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+bulpulse,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+altech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+datafit,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,8,5,6
+hubsec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+hubbul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+labsec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+labbul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,6
+tekly,teknoloji,teknoloji temasında teknoloji hissi,telaffuz orta-zor,5,5,9
+datly,teknoloji,teknoloji temasında teknoloji hissi,telaffuz orta-zor,5,5,9
+corly,teknoloji,teknoloji temasında teknoloji hissi,telaffuz orta-zor,5,5,9
+hubly,teknoloji,teknoloji temasında teknoloji hissi,telaffuz orta-zor,5,5,9
+hizfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,6
+neobolt,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+neosnap,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+surefit,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+truefit,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+neofind,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+neoseek,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+neospot,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+zensec,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,6
+purefit,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,6
+netlesec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,7,5
+isabetal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,8,6,5
+tercihgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,7,5,7
+eslesim,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,6
+esletir,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,8,5,6
+hemental,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,7,5
+hemenly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,6,8
+saglamgo,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,düşük risk,7,5,7
+guvenly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,6,8
+quickora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+logicora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+scoutora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+clearora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+quickivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+logicivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+snapra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,8
+spotra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,8
+sureva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+trueva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+solidva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+primeva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+clearva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+pureva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+sureix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+trueix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+solidix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+primeix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+clearix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+pureix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+quickix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+seekix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,8,4,7
+choosero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,6
+clearero,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,6
+pusulam,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,6
+yonbul,yaratici,yaratici temasında yaratıcı,düşük risk,7,6,6
+yonsec,yaratici,yaratici temasında yaratıcı,düşük risk,7,6,6
+isabetci,yaratici,yaratici temasında yaratıcı,düşük risk,8,5,6
+anindasec,hiz,hiz temasında aninda+sec,marka hissi zayıf,8,6,4
+anindabul,hiz,hiz temasında aninda+bul,marka hissi zayıf,8,6,4
+cabuksec,hiz,hiz temasında cabuk+sec,düşük risk,7,6,5
+cabukbul,hiz,hiz temasında cabuk+bul,düşük risk,7,6,5
+hizligit,hiz,hiz temasında hizli+git,düşük risk,7,6,5
+hizlitap,hiz,hiz temasında hizli+tap,düşük risk,7,6,5
+simdisec,hiz,hiz temasında simdi+sec,düşük risk,7,6,5
+simdibul,hiz,hiz temasında simdi+bul,düşük risk,7,6,5
+swiftal,hiz,hiz temasında swift+al,düşük risk,6,6,6
+swiftgo,hiz,hiz temasında swift+go,telaffuz orta-zor,5,5,8
+swiftify,hiz,hiz temasında swift+ify,düşük risk,6,5,7
+snapsec,hiz,hiz temasında snap+sec,düşük risk,6,6,6
+snapbul,hiz,hiz temasında snap+bul,düşük risk,6,6,6
+snaply,hiz,hiz temasında snap+ly,telaffuz orta-zor,5,5,8
+flashal,hiz,hiz temasında flash+al,düşük risk,6,6,6
+flashgo,hiz,hiz temasında flash+go,telaffuz orta-zor,5,5,8
+flashify,hiz,hiz temasında flash+ify,düşük risk,6,5,7
+quickgo,hiz,hiz temasında quick+go,telaffuz orta-zor,5,5,8
+boltgo,hiz,hiz temasında bolt+go,telaffuz orta-zor,5,5,8
+dashgo,hiz,hiz temasında dash+go,telaffuz orta-zor,5,5,8
+blitzal,hiz,hiz temasında blitz+al,düşük risk,6,6,6
+blitzgo,hiz,hiz temasında blitz+go,telaffuz orta-zor,5,5,8
+blitzify,hiz,hiz temasında blitz+ify,düşük risk,6,5,7
+isabetlial,dogru_secim,dogru_secim temasında isabetli+al,biraz uzun; marka hissi zayıf,8,6,4
+kesinsec,dogru_secim,dogru_secim temasında kesin+sec,düşük risk,7,6,5
+kesinbul,dogru_secim,dogru_secim temasında kesin+bul,düşük risk,7,6,5
+fitsec,dogru_secim,dogru_secim temasında fit+sec,düşük risk,7,6,5
+fitbul,dogru_secim,dogru_secim temasında fit+bul,düşük risk,7,6,5
+sortgo,dogru_secim,dogru_secim temasında sort+go,telaffuz orta-zor,5,5,8
+sortra,dogru_secim,dogru_secim temasında sort+ra,telaffuz orta-zor,5,5,8
+bilgesec,akilli_karar,akilli_karar temasında bilge+sec,düşük risk,7,6,5
+bilgebul,akilli_karar,akilli_karar temasında bilge+bul,düşük risk,7,6,5
+mantikal,akilli_karar,akilli_karar temasında mantik+al,düşük risk,7,6,5
+keskinsec,akilli_karar,akilli_karar temasında keskin+sec,marka hissi zayıf,7,7,4
+keskinbul,akilli_karar,akilli_karar temasında keskin+bul,marka hissi zayıf,7,7,4
+smartal,akilli_karar,akilli_karar temasında smart+al,düşük risk,6,6,6
+smartgo,akilli_karar,akilli_karar temasında smart+go,telaffuz orta-zor,5,5,8
+smartify,akilli_karar,akilli_karar temasında smart+ify,düşük risk,6,5,7
+smartra,akilli_karar,akilli_karar temasında smart+ra,telaffuz orta-zor,5,5,8
+smartix,akilli_karar,akilli_karar temasında smart+ix,düşük risk,6,5,7
+logicsec,akilli_karar,akilli_karar temasında logic+sec,düşük risk,7,6,5
+logicbul,akilli_karar,akilli_karar temasında logic+bul,düşük risk,7,6,5
+logicly,akilli_karar,akilli_karar temasında logic+ly,telaffuz orta-zor,5,5,8
+mindgo,akilli_karar,akilli_karar temasında mind+go,telaffuz orta-zor,5,5,8
+mindra,akilli_karar,akilli_karar temasında mind+ra,telaffuz orta-zor,5,5,8
+brainsec,akilli_karar,akilli_karar temasında brain+sec,düşük risk,7,6,5
+brainbul,akilli_karar,akilli_karar temasında brain+bul,düşük risk,7,6,5
+brainly,akilli_karar,akilli_karar temasında brain+ly,telaffuz orta-zor,5,5,8
+sensesec,akilli_karar,akilli_karar temasında sense+sec,düşük risk,7,6,5
+sensebul,akilli_karar,akilli_karar temasında sense+bul,düşük risk,7,6,5
+sensefy,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,6,5,7
+mantikix,akilli_karar,akilli_karar temasında brandable akıl,düşük risk,7,5,6
+selvion,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,6
+karvion,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,8,4,6
+secmotor,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,5
+bulmotor,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,5
+sectech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,6,6,6
+bultech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,6,6,6
+pulsesec,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,5
+pulsebul,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,6,5
+jetfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,6
+zipfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,6
+algodash,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,5
+solidbul,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,5
+wiseseek,capraz,capraz temasında çapraz kombinasyon,düşük risk,8,5,5
+clearsec,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,5
+clearbul,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,6,5
+flowsec,capraz,capraz temasında çapraz kombinasyon,düşük risk,6,6,6
+isabetsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,marka hissi zayıf; fazla açıklayıcı,8,6,4
+kararsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+kararbul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+cozumsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+cozumbul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+uygunsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+uygunbul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+gorunsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+bulansec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,marka hissi zayıf; fazla açıklayıcı,7,7,4
+bulduran,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+gorusly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,8
+kararly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,8
+tiklasec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+tiklabul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+birtikal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+birdakika,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,8,5,5
+saglamal,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,6,5
+rahatly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,8
+hafifly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,8
+swiftora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+flashora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+smartora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+swiftivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+flashivo,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+snapix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+dashix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+findix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,7,4,7
+comparix,yaratici,yaratici temasında yaratıcı,düşük risk,7,5,6
+smartero,yaratici,yaratici temasında yaratıcı,düşük risk,7,5,6
+trustero,yaratici,yaratici temasında yaratıcı,düşük risk,7,5,6
+hedefly,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,8
+spektra,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,8
+eslesly,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,8
+tercihci,yaratici,yaratici temasında yaratıcı,düşük risk,7,5,6
+anindagit,hiz,hiz temasında aninda+git,marka hissi zayıf,8,5,4
+anindatap,hiz,hiz temasında aninda+tap,marka hissi zayıf,8,5,4
+cabukgit,hiz,hiz temasında cabuk+git,düşük risk,7,5,5
+cabuktap,hiz,hiz temasında cabuk+tap,düşük risk,7,5,5
+simdigit,hiz,hiz temasında simdi+git,düşük risk,7,5,5
+simditap,hiz,hiz temasında simdi+tap,düşük risk,7,5,5
+boltsec,hiz,hiz temasında bolt+sec,telaffuz orta-zor,5,6,6
+boltbul,hiz,hiz temasında bolt+bul,telaffuz orta-zor,5,6,6
+dashsec,hiz,hiz temasında dash+sec,telaffuz orta-zor,5,6,6
+dashbul,hiz,hiz temasında dash+bul,telaffuz orta-zor,5,6,6
+isabetlisec,dogru_secim,dogru_secim temasında isabetli+sec,biraz uzun; marka hissi zayıf,8,6,3
+isabetlibul,dogru_secim,dogru_secim temasında isabetli+bul,biraz uzun; marka hissi zayıf,8,6,3
+matchify,dogru_secim,dogru_secim temasında match+ify,telaffuz orta-zor,5,5,7
+matchix,dogru_secim,dogru_secim temasında match+ix,telaffuz orta-zor,5,5,7
+optsec,dogru_secim,dogru_secim temasında opt+sec,telaffuz orta-zor,5,6,6
+optbul,dogru_secim,dogru_secim temasında opt+bul,telaffuz orta-zor,5,6,6
+sortsec,dogru_secim,dogru_secim temasında sort+sec,telaffuz orta-zor,5,6,6
+sortbul,dogru_secim,dogru_secim temasında sort+bul,telaffuz orta-zor,5,6,6
+matchivo,dogru_secim,dogru_secim temasında brandable seçim,telaffuz orta-zor,5,5,7
+mantiksec,akilli_karar,akilli_karar temasında mantik+sec,marka hissi zayıf,7,6,4
+mantikbul,akilli_karar,akilli_karar temasında mantik+bul,marka hissi zayıf,7,6,4
+mindsec,akilli_karar,akilli_karar temasında mind+sec,telaffuz orta-zor,5,6,6
+mindbul,akilli_karar,akilli_karar temasında mind+bul,telaffuz orta-zor,5,6,6
+piksel,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,7,4,6
+vant,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+nant,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+tant,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+kant,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+plex,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+flex,soyut_marka,soyut_marka temasında soyut brandable,çok soyut,6,4,7
+karmotor,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,7,5,5
+secsignal,teknoloji,teknoloji temasında teknoloji hissi,marka hissi zayıf,7,7,3
+karsignal,teknoloji,teknoloji temasında teknoloji hissi,marka hissi zayıf,7,6,4
+kartech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,6,5,6
+piktech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,6,5,6
+fittech,teknoloji,teknoloji temasında teknoloji hissi,düşük risk,6,5,6
+snapfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,6,5,6
+logiczip,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+neoflash,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+wisebolt,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+solidfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+algofind,capraz,capraz temasında çapraz kombinasyon,marka hissi zayıf,7,6,4
+wisespot,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+clearfit,capraz,capraz temasında çapraz kombinasyon,düşük risk,7,5,5
+easybul,capraz,capraz temasında çapraz kombinasyon,telaffuz orta-zor,5,6,6
+sinyalsec,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,marka hissi zayıf; fazla açıklayıcı,7,7,3
+sinyalbul,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,marka hissi zayıf; fazla açıklayıcı,7,7,3
+tercihly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,7
+goruntap,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,fazla açıklayıcı,7,5,5
+isabetly,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,5,7
+netkrar,turkce_anlam,turkce_anlam temasında Türkçe anlamlı,telaffuz orta-zor,5,6,6
+crispra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+swiftra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+flashra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+quickra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+boltra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+dashra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+findra,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,8
+trustix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,6,4,7
+swiftix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,6,4,7
+flashix,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,çok soyut,6,4,7
+selectra,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,7
+rehberim,yaratici,yaratici temasında yaratıcı,düşük risk,7,5,5
+swiftsec,hiz,hiz temasında swift+sec,telaffuz orta-zor,5,6,5
+swiftbul,hiz,hiz temasında swift+bul,telaffuz orta-zor,5,6,5
+flashsec,hiz,hiz temasında flash+sec,telaffuz orta-zor,5,6,5
+flashbul,hiz,hiz temasında flash+bul,telaffuz orta-zor,5,6,5
+quicksec,hiz,hiz temasında quick+sec,telaffuz orta-zor,5,6,5
+quickbul,hiz,hiz temasında quick+bul,telaffuz orta-zor,5,6,5
+blitzsec,hiz,hiz temasında blitz+sec,telaffuz orta-zor,5,6,5
+blitzbul,hiz,hiz temasında blitz+bul,telaffuz orta-zor,5,6,5
+matchal,dogru_secim,dogru_secim temasında match+al,telaffuz orta-zor,5,6,5
+smartsec,akilli_karar,akilli_karar temasında smart+sec,telaffuz orta-zor,5,6,5
+smartbul,akilli_karar,akilli_karar temasında smart+bul,telaffuz orta-zor,5,6,5
+mindful,akilli_karar,akilli_karar temasında brandable akıl,telaffuz orta-zor,5,5,6
+boltfit,capraz,capraz temasında çapraz kombinasyon,telaffuz orta-zor,5,5,6
+dashfit,capraz,capraz temasında çapraz kombinasyon,telaffuz orta-zor,5,5,6
+wiseflash,capraz,capraz temasında çapraz kombinasyon,marka hissi zayıf,7,5,4
+brainbolt,capraz,capraz temasında çapraz kombinasyon,marka hissi zayıf,7,5,4
+trustsec,capraz,capraz temasında çapraz kombinasyon,telaffuz orta-zor,5,6,5
+logicfind,capraz,capraz temasında çapraz kombinasyon,marka hissi zayıf,7,5,4
+crispsec,capraz,capraz temasında çapraz kombinasyon,telaffuz orta-zor,5,6,5
+matchora,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,7
+trustva,ingilizce_brand,ingilizce_brand temasında İngilizce brandable,telaffuz orta-zor; çok soyut,5,4,7
+matchero,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,6
+selectro,yaratici,yaratici temasında yaratıcı,telaffuz orta-zor,5,5,6
+hemenmatch,capraz,capraz temasında çapraz kombinasyon,biraz uzun; telaffuz orta-zor; marka hissi zayıf,5,6,4
+algomatch,teknoloji,teknoloji temasında teknoloji hissi,telaffuz orta-zor; marka hissi zayıf,5,6,3
